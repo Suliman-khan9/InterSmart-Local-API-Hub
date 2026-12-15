@@ -1,5 +1,7 @@
 # InterSmart Local API Hub
 
+**Local image and video generation API for Windows | Desktop dashboard | n8n workflow automation**
+
 A Windows desktop dashboard and local API for image and video workflows. Manage browser profiles, API keys, job status and verified outputs from one place. Connect automation tools such as n8n through the local API.
 
 ## Get the Windows app
