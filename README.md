@@ -6,11 +6,11 @@ A Windows desktop dashboard and local API for image and video workflows. Manage 
 
 ## Get the Windows app
 
-**Release status: installer built; public download not available yet.**
+**Release status: R11 Windows pre-release is live for early testing. It is not a stable release.**
 
-[Check GitHub Releases](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases) for the customer installer once it is published. Avoid the automatically generated Source code ZIP; that is not the Windows installer.
+[View the R11 Windows pre-release](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-customer-preview) for the installer and checksum. The automatically generated Source code ZIP is not the Windows installer.
 
-When available, download **InterSmart-Local-API-Hub-Setup.exe**, double-click it, and open the app from the desktop shortcut. No manual PowerShell setup for customers. Use your own supported browser and provider account. Provider credits are separate.
+The preview uses a supported Chrome or Brave installation and your own provider account. Provider credits are separate. The currently published installer is unsigned and displays an internal-test notice.
 
 ## What's being verified
 
