@@ -1,11 +1,19 @@
 # InterSmart Local API Hub
 
-Run a local image and video API on your Windows PC. Manage browser profiles, API keys, job history and verified outputs from a desktop dashboard, then connect your workflows with n8n.
+A Windows desktop dashboard and local API for image and video workflows. Manage browser profiles, API keys, job status and verified outputs from one place. Connect automation tools such as n8n through the local API.
 
-## Customer download
+## Get the Windows app
 
-**No public installer has been released yet.** This is the official customer download repository. When the installer is ready for distribution, this repository's Releases page will list the Windows installer, its SHA-256 checksum and installation notes.
+**Release status: installer built; public download not available yet.**
 
-The planned installation flow: download Setup.exe, double-click it, and open the dashboard from the desktop shortcut. No manual PowerShell setup for customers. You will need your own supported provider account and will sign in yourself. Provider credits are separate.
+[Check GitHub Releases](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases) for the customer installer once it is published. Avoid the automatically generated Source code ZIP; that is not the Windows installer.
 
-This repository does not contain private Admin source, personal credentials, browser profiles or production jobs.
+When available, download **InterSmart-Local-API-Hub-Setup.exe**, double-click it, and open the app from the desktop shortcut. No manual PowerShell setup for customers. Use your own supported browser and provider account. Provider credits are separate.
+
+## What's being verified
+
+- Fresh Windows installation and background API startup after a restart.
+- A clean customer browser sign-in and real image and video output.
+- Installer signing and third-party redistribution compliance.
+
+This public repository is for customer downloads and documentation. It does not contain the private Admin repository or personal credentials.
