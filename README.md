@@ -2,7 +2,7 @@
 
 **Windows desktop AI workflow hub | Local API | Browser profiles | n8n automation**
 
-[Download InterSmart 11.3.8.0 — Windows Setup.exe (248.4 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-Setup.exe)
+### [**Download InterSmart 11.3.8.0 — Windows Setup.exe (248.4 MB)**](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-Setup.exe)
 
 Current download: **11.3.8.0** (Latest release). Native WPF Glassy UI, Aurora Mesh backdrop, smooth lamp physics, `JOB_ONLY` queue isolation, and RSA-3072 signed update feed.
 
