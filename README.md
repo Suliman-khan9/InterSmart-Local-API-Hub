@@ -2,7 +2,7 @@
 
 **Windows desktop AI workflow hub | Local API | Browser profiles | n8n automation**
 
-## [Download InterSmart 11.3.8.0 — Release Package (0.1 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-11.3.8.0-staging.zip)
+## [Download InterSmart 11.3.8.0 — Release Package (0.1 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-Setup.exe)
 
 **Current download: 11.3.8.0 Public Preview (pre-release).** New users need only the Setup.exe above. Full real-world customer testing is pending.
 
