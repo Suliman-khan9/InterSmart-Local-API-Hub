@@ -2,11 +2,11 @@
 
 **Windows desktop AI workflow hub | Local API | Browser profiles | n8n automation**
 
-## [Download InterSmart 11.3.7.0 — Windows Setup.exe (248 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.7.0/InterSmart-Local-API-Hub-Setup.exe)
+## [Download InterSmart 11.3.8.0 — Release Package (0.1 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-11.3.8.0-staging.zip)
 
-**Current download: 11.3.7.0 Public Preview (pre-release).** New users need only the Setup.exe above. Full real-world customer testing is pending.
+**Current download: 11.3.8.0 Public Preview (pre-release).** New users need only the Setup.exe above. Full real-world customer testing is pending.
 
-[Release details and checksums](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-public-preview-11.3.7.0)
+[Release details and checksums](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-public-preview-11.3.8.0)
 
 ## What InterSmart does
 
@@ -69,6 +69,6 @@ If you encounter an issue, share the Windows version, InterSmart version, affect
 
 ## Previous release
 
-[Archived R11 Preview](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-customer-preview) — retained for compatibility; **new users should download 11.3.7.0 using the top link.**
+[Archived R11 Preview](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-customer-preview) — retained for compatibility; **new users should download 11.3.8.0 using the top link.**
 
 This repository is for customer downloads and documentation. It does not contain the private Admin repository or personal credentials.
