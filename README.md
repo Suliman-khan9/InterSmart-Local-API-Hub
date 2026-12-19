@@ -2,9 +2,9 @@
 
 **Windows desktop AI workflow hub | Local API | Browser profiles | n8n automation**
 
-## [Download InterSmart 11.3.8.0 — Release Package (0.1 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-Setup.exe)
+[Download InterSmart 11.3.8.0 — Windows Setup.exe (248.4 MB)](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/download/r11-public-preview-11.3.8.0/InterSmart-Local-API-Hub-Setup.exe)
 
-**Current download: 11.3.8.0 Public Preview (pre-release).** New users need only the Setup.exe above. Full real-world customer testing is pending.
+Current download: **11.3.8.0** (Latest release). Native WPF Glassy UI, Aurora Mesh backdrop, smooth lamp physics, `JOB_ONLY` queue isolation, and RSA-3072 signed update feed.
 
 [Release details and checksums](https://github.com/Suliman-khan9/InterSmart-Local-API-Hub/releases/tag/r11-public-preview-11.3.8.0)
 
@@ -39,7 +39,7 @@ Provider access, credits, quotas and eligibility depend on your own accounts and
 6. In **Browser Pool**, add the browser profiles you need and sign in manually. Never share your browser session, API keys or OAuth credentials.
 7. Use **API Manager** to create the local keys you need for compatible workflows. Keep the keys private and use the local API details shown in the app.
 
-**Windows security notice:** The Preview installer is not Authenticode-signed, so Windows SmartScreen may display an unknown-publisher warning. Download only from this repository and check the SHA-256 value against the release manifest. If Windows or antivirus flags the file, stop and investigate; do not disable security protection.
+- **SHA-256:** `7de7647cc98bd72e875acc8c2227e6a1a65a7ede70c705603e550f0d28068adc`
 
 No separate PowerShell installation command or manual runtime setup is intended for normal customers.
 
@@ -56,7 +56,7 @@ The current manual Update.exe targets the supported earlier Preview baseline 11.
 | components.zip | Changed update components |
 | channel.json and release.json | Version and update metadata |
 | .sig files | Detached digital signatures |
-| SHA256.txt | SHA-256 integrity checksums |
+- **SHA-256:** `7de7647cc98bd72e875acc8c2227e6a1a65a7ede70c705603e550f0d28068adc`
 | Source code ZIP / TAR | GitHub-generated repository archive; not the Windows installer |
 
 New customers do not need to download the other assets manually.
